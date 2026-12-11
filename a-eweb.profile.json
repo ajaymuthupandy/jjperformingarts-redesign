@@ -1,0 +1,68 @@
+{
+  "site": "jjperformingarts",
+  "originalUrl": "https://jjperformingarts.in",
+  "originalDomain": "jjperformingarts.in",
+  "siteType": "single-page",
+  "industry": "performing arts academy",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": {
+    "logoFont": "Allura",
+    "allowed": [
+      "Allura",
+      "Roboto"
+    ],
+    "maxFamilies": 2
+  },
+  "colours": {
+    "brand": [
+      "#121117",
+      "#cd6ac7"
+    ],
+    "maxBrandColours": 2
+  },
+  "header": {
+    "behaviour": "sticky",
+    "navMinPx": 16
+  },
+  "layout": {
+    "maxSideMarginPx": 64,
+    "maxSectionPaddingPx": 96,
+    "maxFooterVh": 0.4,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": "single-page",
+    "exemptSelectors": []
+  },
+  "content": {
+    "copy": "short",
+    "allowEyebrows": false,
+    "allowNumberLabels": false
+  },
+  "motion": {
+    "scrollAnimations": "rich",
+    "allowPinnedSections": true,
+    "allowCursorEffects": false,
+    "heroVideoControls": false
+  },
+  "images": {
+    "allowGeneratedImages": false
+  },
+  "design": {
+    "primary": "#17 Aurora / Mesh Gradient UI",
+    "supporting": [
+      "#56 Frosted Glass UI"
+    ],
+    "layout": [
+      "#27 Bento Grid"
+    ],
+    "interaction": [
+      "#16 3D / Spatial UI",
+      "GSAP Flip image swap",
+      "light sweep"
+    ]
+  },
+  "notes": [
+    "Logo monogram is a calligraphic script (Allura); Roboto (original site font) kept only for small body copy and nav for legibility.",
+    "2026-12-11: user asked for the hero card deck to play through every card on scroll before moving to the next section -> hero is pinned (pinSpacing on). Hero tagline, CTAs, stats, marquee and hero scroll parallax removed at user request. Footer kept compact."
+  ]
+}

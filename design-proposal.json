@@ -1,0 +1,13 @@
+{
+  "site": "jjperformingarts",
+  "industry": "performing arts academy",
+  "style": { "primary": "#17 Aurora / Mesh Gradient UI", "supporting": ["#56 Frosted Glass UI"], "layout": ["#27 Bento Grid"], "interaction": ["3D rotating program card deck", "GSAP Flip bento swap", "3D flip team cards", "light sweep"] },
+  "fonts": ["Allura", "Roboto"],
+  "palette": ["#121117", "#cd6ac7", "#a9d4f0", "#f4eff6"],
+  "hero": "full-bleed monochrome stage photo, orchid/sky aurora glow from logo blob, giant script academy name with light sweep left, 3D deck of 5 program cards auto-flipping right, class-name marquee band",
+  "sections": ["aurora stage hero + 3D card deck", "founder portrait with glass quote + counters", "programs bento with Flip swap", "mission + 5 glass value cards on aurora mesh", "team 3D flip cards", "contact glass form + addresses"],
+  "motifs": ["watercolour orchid/sky blob from logo as aurora mesh", "music staff marquee"],
+  "components": ["Header", "Hero", "CardDeck", "About", "Programs", "Values", "Team", "Contact", "Footer", "SmoothScroll"],
+  "header": "sticky frosted ink bar",
+  "footer": "compact single band, light logo, nav, socials, contact"
+}
